@@ -1,4 +1,4 @@
-# 🎓 Smart Attendance Management System
+﻿# 🎓 Smart Attendance Management System
 
 <div align="center">
 
@@ -202,7 +202,7 @@ Make sure the following are installed on your machine:
 
 **Step 1 — Clone the repository**
 ```bash
-git clone https://github.com/yourusername/smart_attendance_system.git
+git clone https://github.com/w4simg/smart_attendance_system.git
 cd smart_attendance_system
 ```
 
@@ -255,7 +255,7 @@ http://localhost:8081/login
 
 ```bash
 # 1. Clone the project
-git clone https://github.com/yourusername/smart_attendance_system.git
+git clone https://github.com/w4simg/smart_attendance_system.git
 cd smart_attendance_system
 
 # 2. Create MySQL database
