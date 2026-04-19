@@ -1,0 +1,53 @@
+# ===================================================
+# Spring Boot / Maven - .gitignore
+# ===================================================
+
+# Compiled output
+target/
+*.class
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.eclipse/
+.classpath
+.project
+.settings/
+*.tmproj
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ===================================================
+# SENSITIVE FILES - NEVER COMMIT THESE
+# ===================================================
+# Real credentials go here - commit application.properties.example instead
+src/main/resources/application.properties
+
+# Environment files
+.env
+.env.*
+*.env
+
+# Log files
+*.log
+logs/
+
+# ===================================================
+# PRIVATE / PERSONAL FILES - Not for public repo
+# ===================================================
+generate_dba_viva.py
+Presentation_Documents/
